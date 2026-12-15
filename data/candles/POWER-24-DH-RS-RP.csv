@@ -1,0 +1,3 @@
+ticker,ts,close,mean,yes_bid,yes_ask,volume,open_interest
+POWER-24-DH-RS-RP,1736215200,0.01,0.01,0.0,0.01,1000.0,1682497.0
+POWER-24-DH-RS-RP,1738342800,0.01,0.01,0.0,0.01,10.0,1682497.0

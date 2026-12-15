@@ -1,0 +1,3 @@
+ticker,ts,close,mean,yes_bid,yes_ask,volume,open_interest
+INXY-23DEC29-B5200,1702584000,0.01,0.01,0.0,0.01,69.0,62009.0
+INXY-23DEC29-B5200,1703016000,0.01,0.01,0.0,0.01,3.0,62009.0

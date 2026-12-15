@@ -1,0 +1,3 @@
+ticker,ts,close,mean,yes_bid,yes_ask,volume,open_interest
+INXD-24DEC31-T3200,1733436000,0.01,0.01,0.0,0.01,500.0,127334.0
+INXD-24DEC31-T3200,1735023600,0.01,0.01,0.0,0.01,700.0,128034.0

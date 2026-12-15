@@ -1,0 +1,3 @@
+ticker,ts,close,mean,yes_bid,yes_ask,volume,open_interest
+HOUSEMOV-24-D-T16,1736319600,0.01,0.01,0.0,0.01,80.0,116125.0
+HOUSEMOV-24-D-T16,1737385200,0.01,0.01,0.0,0.01,20.0,116125.0
