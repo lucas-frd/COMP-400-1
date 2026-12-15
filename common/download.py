@@ -18,7 +18,6 @@ def download_series(client: KalshiClient):
         })
     series_df = pd.DataFrame(rows)
     series_df.to_csv(os.path.join(config.DATA_DIR, "series.csv"), index=False)
-    print(f"Saved {len(series_df)} series to data/series.csv")
 
 # Downloads every settled yes/no markets of the busiest series of each category
 def download_markets(client: KalshiClient):
@@ -40,11 +39,9 @@ def download_markets(client: KalshiClient):
             for market in markets:
                 if market.get("market_type") == "binary": # keep only yes/no markets
                     rows.append(market_to_row(market, series["series_ticker"], category, series["title"]))
-            print(f"{category} {series['series_ticker']} {len(markets)} settled markets")
 
     markets_df = pd.DataFrame(rows).drop_duplicates("ticker")
     markets_df.to_csv(os.path.join(config.DATA_DIR, "markets.csv"), index=False)
-    print(f"Saved {len(markets_df)} markets to data/markets.csv")
 
 # Downloads the hourly history of the specified markets in the last 30 days before close
 def download_price_history(client: KalshiClient):
@@ -59,8 +56,7 @@ def download_price_history(client: KalshiClient):
     )
 
     to_download = [m for _, m in markets.iterrows() if not os.path.exists(candle_file(m["ticker"]))]
-    print(f"{len(markets)} markets selected, {len(to_download)} not downloaded yet")
-
+    
     for market in to_download:
         close_time = to_unix(market["close_time"])
         open_time = to_unix(market["open_time"])
