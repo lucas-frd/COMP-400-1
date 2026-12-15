@@ -28,7 +28,7 @@ def add_spike_columns(candles_df):
     )
     return candles_df
 
-# Splits spikes into sustainded spikes and news blips
+# Splits spikes into sustained spikes and news blips
 def add_sustained_column(candles_df):
     def average_volume_after(market_df):
         window = pd.Timedelta(hours=config.SPIKE_SUSTAIN_HOURS)
@@ -94,7 +94,7 @@ def summarize_markets(candles_df):
         .reset_index()
     )
 
-# For each category, share of events with at least one comment and number of comments per 100k traded
+# One row per category with its number of markets and their spike date
 def summarize_categories(market_summary):
     return market_summary.groupby("category").agg(
         markets=("ticker", "count"),

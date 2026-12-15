@@ -11,7 +11,7 @@ pip install -r requirements.txt
 
 ## How to run
 
-Run everything in this order:
+Run everything in this order from this folder (download can be skipped as the data has been pushed to the repository):
 
 ```bash
 # Main study
@@ -32,3 +32,4 @@ python run.py midterms-analyze    # products, party check, Google Trends, case s
 - `data/`: tables for the main study
 - `data/midterms/`: tables for the midterms
 - `figures/main_study/` and `figures/midterms/`: the figures used in the report
+- `data/midterms/trends`: manually exported from Google Trends
